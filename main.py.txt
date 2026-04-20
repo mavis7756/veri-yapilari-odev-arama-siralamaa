@@ -1,0 +1,19 @@
+from search import linear_search, binary_search
+from sorting import bubble_sort, selection_sort, insertion_sort, merge_sort, quick_sort
+
+arr = [7, 3, 9, 2, 5, 1, 8]
+
+print("Orijinal Dizi:", arr)
+
+# Sorting test
+print("Bubble Sort:", bubble_sort(arr.copy()))
+print("Selection Sort:", selection_sort(arr.copy()))
+print("Insertion Sort:", insertion_sort(arr.copy()))
+print("Merge Sort:", merge_sort(arr.copy()))
+print("Quick Sort:", quick_sort(arr.copy()))
+
+# Search test (binary için sıralı liste gerekli)
+sorted_arr = sorted(arr)
+
+print("\nLinear Search (5):", linear_search(arr, 5))
+print("Binary Search (5):", binary_search(sorted_arr, 5))
